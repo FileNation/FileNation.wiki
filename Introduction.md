@@ -1,6 +1,7 @@
 # Welcome to the FileNation wiki!
 
 Introducing FileNation
+
 Hello World!
 
 This is the first FileNation blog post and we hope the first building block of a community that strongly supports and shares our vision.
